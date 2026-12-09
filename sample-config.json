@@ -1,0 +1,21 @@
+{
+  "environment": "development",
+  "services": [
+    {
+      "name": "api",
+      "port": 8080,
+      "enabled": true,
+      "description": "Application API"
+    },
+    {
+      "name": "worker",
+      "port": 8081,
+      "enabled": true
+    },
+    {
+      "name": "metrics",
+      "port": 9090,
+      "enabled": false
+    }
+  ]
+}

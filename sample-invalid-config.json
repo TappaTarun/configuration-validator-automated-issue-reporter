@@ -1,0 +1,22 @@
+{
+  "environment": "prod",
+  "services": [
+    {
+      "name": "api",
+      "port": 8080,
+      "enabled": true
+    },
+    {
+      "name": "worker",
+      "port": 8080,
+      "enabled": true
+    },
+    {
+      "name": "",
+      "port": 70000,
+      "enabled": "yes",
+      "unexpected": "value"
+    }
+  ],
+  "extra": "unexpected"
+}
