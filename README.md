@@ -19,7 +19,7 @@ Python 3.10 or newer. The project uses only Python's standard library; no third-
 
 From the project folder:
 
-```bash
+```</> bash
 python main.py sample-config.json
 ```
 
@@ -27,7 +27,7 @@ Expected result: validation passes. Outputs are written to `validation-report.js
 
 Try the invalid sample:
 
-```bash
+```</> bash
 python main.py sample-invalid-config.json
 ```
 
@@ -35,7 +35,7 @@ This should report errors and return exit code `1`.
 
 Choose custom output paths:
 
-```bash
+```</> bash
 python main.py sample-config.json --report reports/run1.json --database data/history.db
 ```
 
@@ -43,17 +43,20 @@ The output directories must already exist.
 
 ## Run tests
 
-```bash
+```</> bash
 python -m unittest discover -s tests -v
 ```
 
 ## Configuration format
-
-```json
-{
+</> JSON
+```{
   "environment": "development",
   "services": [
-    {"name": "api", "port": 8080, "enabled": true}
+    {
+      "name": "api",
+      "port": 8080,
+      "enabled": true
+    }
   ]
 }
 ```
